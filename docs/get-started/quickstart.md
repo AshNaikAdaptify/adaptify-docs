@@ -29,12 +29,17 @@ At the top of the product page:
 
 ## 3. Look through the tabs
 
-The tabs hold the product's assets for that state and release: **Forms**, **Manual**, **Rates**, **Rules** and **Supporting Materials**. Each tab shows a count.
+The tabs hold the product's assets for that state and release: **Forms**, **Manual**, **Rules**, **Rates** and **Supporting Materials**. Each tab shows a count.
 
 - On **Forms**, each row lists the form number and edition.
 - **Shared · 2** marks a form used in two states.
 - **Update** marks a form changed in that release.
 - **Rules** lists the rules extracted from your manuals.
+
+<figure markdown="span">
+  ![A product page, with Jurisdiction, Release, Current release, and the Forms, Manual, Rules, Rates and Supporting Materials tabs](../assets/product-vault/product-detail.webp)
+  <figcaption>At the top of the product page, choose a <strong>Jurisdiction</strong> and <strong>Release</strong>. The tabs hold the product's assets for that state and release: <strong>Forms</strong>, <strong>Manual</strong>, <strong>Rules</strong>, <strong>Rates</strong> and <strong>Supporting Materials</strong>.</figcaption>
+</figure>
 
 ## 4. Open a project
 
@@ -46,9 +51,19 @@ A combined project shows how many child projects are complete, for example **0 o
 ## 5. Open a filing
 
 1. In the left navigation, choose **Filing Manager**.
-2. Open a filing card.
+2. Open a filing. The default view is a list; you can also switch to a grid.
 
-The filing header shows the **Jurisdiction**, **Filing type**, **Product**, **Target submission**, **Owner** and **Projects**, and a tracker shows how many steps are ready. Under the **Filing** tab, **Filing information** shows the status of the **Filing package** and the **Submission**, followed by the forms and rates in scope. The other tabs are **Objections**, **Notes**, **Team** and **Activity**.
+Select **Show details** to see **Jurisdiction**, **Filing type**, **Product**, **Target submission**, **Owner** and **Projects**. The header also shows how many path steps are ready, for example "0 of 9 ready" or "6 of 7 ready." Choose **Path to submission ›** to open the **Path to submission** panel. Under the **Filing** tab, **Filing information** shows the status of the **Filing package** and the **Submission**, followed by the forms and rules in scope. The other tabs are **Objections**, **Notes**, **Team** and **Activity**.
+
+<figure markdown="span">
+  ![A filing page with Show details open, showing Jurisdiction, Filing type, Product, Target submission, Owner, Projects and 0 of 9 ready](../assets/filing-manager/filing-detail-show-details.webp)
+  <figcaption>Select <strong>Show details</strong> to see <strong>Jurisdiction</strong>, <strong>Filing type</strong>, <strong>Product</strong>, <strong>Target submission</strong>, <strong>Owner</strong> and <strong>Projects</strong>. The header also shows how many path steps are ready, for example "0 of 9 ready."</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Path to submission panel on a filing, with nine steps and a Current line](../assets/filing-manager/path-to-submission.webp)
+  <figcaption>Choose <strong>Path to submission ›</strong> to open the <strong>Path to submission</strong> panel.</figcaption>
+</figure>
 
 ## Next
 

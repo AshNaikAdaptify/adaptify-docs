@@ -11,13 +11,20 @@ video: ""
 
 Do this when the state sends an objection letter about a filing. Each objection gets its own page, where you build and track your response.
 
+On the **Objections** tab, an empty filing reads "No objections received."
+
+<figure markdown="span">
+  ![The Objections tab on a filing, reading No objections received](../assets/filing-manager/filing-objections.webp)
+  <figcaption>On the <strong>Objections</strong> tab, an empty filing reads "No objections received."</figcaption>
+</figure>
+
 ## Before you start
 
 - Save the state's objection letter as a PDF.
 
 ## Steps
 
-1. On the filing, open the **Objections** tab and choose **+ Add objection**.
+1. On the filing, open the **Objections** tab. When you can add an objection, choose **+ Add objection**.
 2. Enter the **Objection number** and pick the **Response due** date from the calendar. Drag in the objection letter or choose **Browse files**, then choose **Add objection**. The objection shows **In Progress**.
 3. Open the objection. Its page has **Response items**, **Forms** and **Supporting documents**.
 4. Add a response item: enter a **Description** and choose a **Preparer**, then choose **+ Add item**.

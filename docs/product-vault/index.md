@@ -20,15 +20,17 @@ The summary cards show how many **Products**, **Lines of business** and **Jurisd
 
 ## Find a product
 
-Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
+Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**. When **Programs** is selected, the search field reads **Search programs...**.
 
 1. Select **Product Vault** in the left navigation.
 2. Use **Search products...**, **Filters** or **Sort** to find the product. **Filters** include **Insurance type**, **Line of business**, **Jurisdiction** and **Active work**. **Sort** offers **A-Z**, **Z-A** and **Recently updated**.
 3. If the catalog is longer than one page, select **Load more** to see the next rows.
 4. Open the product.
-5. Choose a state under **Jurisdiction**. A status chip next to it shows where that state stands, for example **Pending import** or **Processed**.
+5. Choose a state under **Jurisdiction**. A status chip next to it shows where that state stands, for example **Processed**.
 
 In the **Product catalog**, each row shows the product's states and when it was last updated. **Status** shows where the product stands, for example **Published** or **Pending Import**. **Active work** shows any open Workbench projects, for example **1 project**.
+
+Choose **Programs** to group the catalog by program. Products with no program appear under **NO PROGRAM**.
 
 <figure markdown="span">
   ![Product Vault, with the Products, Lines of business and Jurisdictions cards above the Product catalog](../assets/product-vault/product-vault-landing.webp)
@@ -45,6 +47,11 @@ In the **Product catalog**, each row shows the product's states and when it was 
   <figcaption><strong>Sort</strong> offers <strong>A-Z</strong>, <strong>Z-A</strong> and <strong>Recently updated</strong>.</figcaption>
 </figure>
 
+<figure markdown="span">
+  ![The Product catalog with Programs selected, Search programs, and products listed under NO PROGRAM](../assets/product-vault/product-vault-programs.webp)
+  <figcaption>Choose <strong>Programs</strong> to group the catalog by program. Products with no program appear under <strong>NO PROGRAM</strong>. The search field reads <strong>Search programs...</strong>.</figcaption>
+</figure>
+
 ## What a product contains
 
 Each state of a product has these tabs. The count on each tab shows how many items it holds.
@@ -57,15 +64,38 @@ Each state of a product has these tabs. The count on each tab shows how many ite
 | **Rates** | Rate files |
 | **Supporting Materials** | Supporting documents |
 
+On **Forms**, use **Search forms** and **Download all**. Each form can have **Word** and **PDF**, and an **Update** chip when it changed in that release.
+
+On **Rules**, switch between **Hierarchy** and **Source pages**. Use the **All manuals** dropdown and **Search rules...** to find a rule. In **Rule hierarchy**, a manual can show a **Not reviewed** chip. The right pane reads "Select a rule or a page to see it in the manual" until you select one.
+
+<figure markdown="span">
+  ![The Rules tab on a product page, with Hierarchy, Source pages and Search rules](../assets/product-vault/product-detail-rules.webp)
+  <figcaption>On <strong>Rules</strong>, switch between <strong>Hierarchy</strong> and <strong>Source pages</strong>, and use <strong>Search rules...</strong> to find a rule.</figcaption>
+</figure>
+
 When you publish a state, its files become the product's **Baseline**: the first release that later updates build on. See [Review and publish](review-and-publish.md).
 
 ## See every asset on a product
 
-On the product page, use **Show details**, or open **Actions** for **Asset summary** and **Edit product**. To see all of a product's assets in one list, select **Actions**, then **Asset summary**. The **Assets summary** dialog has a tab each for **Forms**, **Manuals**, **Rules** and **Rates**. Each asset shows its status, for example **Published**, and the states it's used in. Draft assets that aren't used in any state can be deleted there.
+On the product page, use **Show details**, or open **Actions** for **Asset summary** and **Edit product**. A **Projects (n) & filings (n)** control shows how many Workbench projects and filings are tied to the product.
+
+Select **Show details** to see a short product code, then **Insurance type**, **Line of business**, **Group**, **Underwriting company**, **MGA**, **Program**, **Jurisdictions**, **Updated** and **Additional fields**. **Additional fields** can show a count, for example "1 field →".
+
+To see all of a product's assets in one list, select **Actions**, then **Asset summary**. The **Assets summary** dialog has a tab each for **Forms**, **Manuals**, **Rules** and **Rates**. Each asset shows its status, for example **Published**, and the states it's used in. Draft assets that aren't used in any state can be deleted there.
 
 <figure markdown="span">
   ![A product page, with Jurisdiction, Release, Show details and Actions, and the Forms tab](../assets/product-vault/product-detail.webp)
   <figcaption>Open a product to choose a <strong>Jurisdiction</strong> and <strong>Release</strong>, then use the <strong>Forms</strong>, <strong>Manual</strong>, <strong>Rules</strong>, <strong>Rates</strong> and <strong>Supporting Materials</strong> tabs.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A product page with Show details open, showing Insurance type, Line of business and the other product fields](../assets/product-vault/product-detail-show-details.webp)
+  <figcaption>Select <strong>Show details</strong> to see the product code, then <strong>Insurance type</strong>, <strong>Line of business</strong>, <strong>Group</strong>, <strong>Underwriting company</strong> and the other product fields.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Jurisdiction dropdown on a product page, with a list of states](../assets/product-vault/product-detail-jurisdiction.webp)
+  <figcaption>On the product page, choose a state under <strong>Jurisdiction</strong>.</figcaption>
 </figure>
 
 <figure markdown="span">

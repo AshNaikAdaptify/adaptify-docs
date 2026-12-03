@@ -9,7 +9,14 @@ video: ""
 
 # Complete a project: Admitted or Non-admitted
 
-When every child project has reached **End**, you finish the project with **Complete project**. The dialog has two tabs. Pick the one that matches how each state is regulated.
+When every child project has reached **End**, you finish the project with **Complete project**. On a combined project, a banner can state that only the project owner can mark the combined project **Completed**.
+
+<figure markdown="span">
+  ![A combined project with all child projects completed and a banner that only the project owner can mark it Completed](../../assets/workbench/combined-project-completed.webp)
+  <figcaption>On a combined project, a banner can state that only the project owner can mark the combined project <strong>Completed</strong>.</figcaption>
+</figure>
+
+The dialog has two tabs. Pick the one that matches how each state is regulated.
 
 | Choose | When | Result |
 |---|---|---|
