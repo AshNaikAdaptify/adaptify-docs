@@ -26,6 +26,11 @@ Columns:
 - **LOB**
 - **SERFF #**
 
+<figure markdown="span">
+  ![The Forms library tab, with attachments, edition date, status, state and LOB](../assets/oneview/oneview-forms-library.webp)
+  <figcaption>The <strong>Forms library</strong> lists forms across the filings in the selected project. Use <strong>With attachments only</strong> and <strong>Show older versions</strong>, or <strong>Export</strong>.</figcaption>
+</figure>
+
 ## Rate/rule library
 
 Columns:
@@ -37,6 +42,11 @@ Columns:
 - **State**
 - **LOB**
 - **SERFF #**
+
+<figure markdown="span">
+  ![The Rate/rule library tab, with exhibit status, state and LOB](../assets/oneview/oneview-rate-rule-library.webp)
+  <figcaption>The <strong>Rate/rule library</strong> lists rate and rule exhibits across those filings, with the same toolbar as the Forms library.</figcaption>
+</figure>
 
 Statuses you may see include **Filed**, **Approved** and **Bypassed**.
 

@@ -25,6 +25,11 @@ The dialog tells you how many filings match the current filters and search.
 
 Then **Cancel** or **Export**.
 
+<figure markdown="span">
+  ![The Export filings dialog, with Complete export and Quick export, and Excel or CSV](../assets/oneview/oneview-export.webp)
+  <figcaption>Select <strong>Export</strong> on the Filings toolbar. Choose <strong>Complete export</strong> or <strong>Quick export</strong>, then <strong>Excel (XLSX)</strong> or <strong>CSV</strong>.</figcaption>
+</figure>
+
 The **Forms library** and **Rate/rule library** toolbars also have **Export**. See [Forms library and Rate/rule library](libraries.md).
 
 ## Next

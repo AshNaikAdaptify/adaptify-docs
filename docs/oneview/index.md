@@ -16,9 +16,19 @@ video: ""
 
 ## Open OneView
 
+<figure markdown="span">
+  ![OneView Filings tab, with the left navigation, the four OneView tabs and the Filings grid](../assets/oneview/oneview-filings-grid.webp)
+  <figcaption>OneView opens on the <strong>Filings</strong> tab, after <strong>Filing Manager</strong> in the left navigation. <strong>Add filing</strong> and <strong>Upload SERFF PDFs</strong>, at the top right, are admin-only, as is the Global Admin banner.</figcaption>
+</figure>
+
 1. Select **OneView** in the left navigation, after **Filing Manager**.
 2. The heading is **OneView** followed by your company name. Use **Collapse header** to hide or show that header.
 3. At the top right, open the **Project** selector and choose one of your projects. The Filings, Forms library, Rate/rule library and Reports tabs all follow that project.
+
+<figure markdown="span">
+  ![The OneView Project selector open at the top right of the Filings grid](../assets/oneview/oneview-project-selector.webp)
+  <figcaption>The <strong>Project</strong> selector at the top right switches which project's filings you are viewing. <strong>Add filing</strong> and <strong>Upload SERFF PDFs</strong> are admin-only.</figcaption>
+</figure>
 
 People who are not in any project see all of the company's filings. People who are in projects see only those projects, one at a time.
 

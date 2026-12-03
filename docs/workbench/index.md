@@ -29,7 +29,15 @@ Open it from **Workbench** in the left navigation.
   - Turn on **Show Archived Projects Only** to see archived projects.
 - **+ New project:** at the top right of the **Project portfolio**. The menu offers **Product update** ("Update forms, rates, or rules") and **New product** ("Create a new insurance product"). See [Create a project](create-project/index.md).
 
-![Workbench with the work cards, the Project portfolio and the + New project menu open: Product update and New product](../assets/workbench/new-project-menu.webp)
+<figure markdown="span">
+  ![Project Workbench, with the work-type cards and the Project portfolio](../assets/workbench/workbench-landing.webp)
+  <figcaption>Workbench opens with cards for <strong>Form updates</strong>, <strong>Rate updates</strong>, <strong>Rules updates</strong> and <strong>New product</strong>, then the <strong>Project portfolio</strong>. The Global Admin banner is admin-only.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The + New project menu, with Product update and New product](../assets/workbench/workbench-new-project-menu.webp)
+  <figcaption>Select <strong>+ New project</strong> at the top right of the <strong>Project portfolio</strong>, then choose <strong>Product update</strong> or <strong>New product</strong>.</figcaption>
+</figure>
 
 ## Which project do I need?
 

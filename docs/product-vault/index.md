@@ -30,7 +30,20 @@ Your products are listed in the **Product catalog**, with each product's **Statu
 
 In the **Product catalog**, each row shows the product's states and when it was last updated. **Status** shows where the product stands, for example **Published** or **Pending Import**. **Active work** shows any open Workbench projects, for example **1 project**.
 
-![Product Vault with the summary cards and the Product catalog, showing a published product and one pending import](../assets/product-vault/product-catalog.webp)
+<figure markdown="span">
+  ![Product Vault, with the Products, Lines of business and Jurisdictions cards above the Product catalog](../assets/product-vault/product-vault-landing.webp)
+  <figcaption>The <strong>Product catalog</strong> lists each product with its <strong>Status</strong> and <strong>Active work</strong>. Use <strong>Search products...</strong>, <strong>Filters</strong>, <strong>Sort</strong> and <strong>Add product</strong> at the top of the catalog. The Global Admin banner is admin-only.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Product catalog with the Filters row open: Insurance type, Line of business, Jurisdiction and Active work](../assets/product-vault/product-vault-filters.webp)
+  <figcaption>Select <strong>Filters</strong> to narrow the catalog by <strong>Insurance type</strong>, <strong>Line of business</strong>, <strong>Jurisdiction</strong> and <strong>Active work</strong>.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Product catalog Sort menu, with A-Z, Z-A and Recently updated](../assets/product-vault/product-vault-sort.webp)
+  <figcaption><strong>Sort</strong> offers <strong>A-Z</strong>, <strong>Z-A</strong> and <strong>Recently updated</strong>.</figcaption>
+</figure>
 
 ## What a product contains
 
@@ -49,6 +62,16 @@ When you publish a state, its files become the product's **Baseline**: the first
 ## See every asset on a product
 
 On the product page, use **Show details**, or open **Actions** for **Asset summary** and **Edit product**. To see all of a product's assets in one list, select **Actions**, then **Asset summary**. The **Assets summary** dialog has a tab each for **Forms**, **Manuals**, **Rules** and **Rates**. Each asset shows its status, for example **Published**, and the states it's used in. Draft assets that aren't used in any state can be deleted there.
+
+<figure markdown="span">
+  ![A product page, with Jurisdiction, Release, Show details and Actions, and the Forms tab](../assets/product-vault/product-detail.webp)
+  <figcaption>Open a product to choose a <strong>Jurisdiction</strong> and <strong>Release</strong>, then use the <strong>Forms</strong>, <strong>Manual</strong>, <strong>Rules</strong>, <strong>Rates</strong> and <strong>Supporting Materials</strong> tabs.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Actions menu on a product page, with Asset summary and Edit product](../assets/product-vault/product-detail-actions.webp)
+  <figcaption>On the product page, open <strong>Actions</strong> for <strong>Asset summary</strong> and <strong>Edit product</strong>, or select <strong>Show details</strong>.</figcaption>
+</figure>
 
 ## Bring a product in
 

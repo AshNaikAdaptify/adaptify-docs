@@ -21,9 +21,19 @@ video: ""
 
 The list columns are **Filing**, **Source project**, **Owner** and **Last updated**. A filing's name comes from its project and state, for example "Filing - Personal Auto fall update (Form, Rate) (AL)".
 
+<figure markdown="span">
+  ![Filing Manager, with the Filings list and its search, filter, sort and group tools](../assets/filing-manager/filing-manager-list.webp)
+  <figcaption>Select <strong>Filing Manager</strong> to see your filings, then use <strong>Search filings</strong>, <strong>Filters</strong>, <strong>Sort</strong> and <strong>Group</strong> to find one. The Global Admin banner is admin-only.</figcaption>
+</figure>
+
 ## What's on a filing page
 
 The header shows a progress indicator, for example "6 of 7 ready", and **Show details**. The tabs are **Filing**, **Objections**, **Notes**, **Team** and **Activity**.
+
+<figure markdown="span">
+  ![A filing page, with Filing information, Rules and Clean, Redline and Side by side](../assets/filing-manager/filing-detail.webp)
+  <figcaption>A filing page has <strong>Filing</strong>, <strong>Objections</strong>, <strong>Notes</strong>, <strong>Team</strong> and <strong>Activity</strong> tabs. Under <strong>Filing information</strong> you can view the filing package and submission; each in-scope rule has <strong>Clean</strong>, <strong>Redline</strong> and <strong>Side by side</strong>.</figcaption>
+</figure>
 
 | Area | What it shows |
 |---|---|

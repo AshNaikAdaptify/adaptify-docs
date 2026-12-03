@@ -38,6 +38,11 @@ These sections start collapsed: **Forms**, **Rates/rules**, **Supporting documen
 
 **Clear** empties the drawer. **Search** runs it.
 
+<figure markdown="span">
+  ![The Advanced search drawer open over the Filings grid, showing the Main section fields](../assets/oneview/oneview-advanced-search.webp)
+  <figcaption>Select <strong>Advanced search</strong> to fill in several fields at once. Filings must match every field you fill in. <strong>Add filing</strong>, visible on the dimmed grid, is admin-only.</figcaption>
+</figure>
+
 ## Save search
 
 Select **Save search** to open the **Save search** dialog. It "Saves the current filters and project."
@@ -47,6 +52,11 @@ Select **Save search** to open the **Save search** dialog. It "Saves the current
 - **Open the grid with this search** (checkbox)
 
 Then **Cancel** or **Save**.
+
+<figure markdown="span">
+  ![The Save search dialog, with Name, Description and Open the grid with this search](../assets/oneview/oneview-save-search.webp)
+  <figcaption><strong>Save search</strong> keeps the current filters and the project you have selected. <strong>Name</strong> is required.</figcaption>
+</figure>
 
 ## Reset filters and Reset all
 

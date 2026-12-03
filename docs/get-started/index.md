@@ -35,7 +35,10 @@ See [Your Dashboard](dashboard.md).
 
 Product Vault is a governed repository for all products. It's the single source of truth for your product assets.
 
-![Product Vault, with the Products, Lines of business and Jurisdictions cards above the Product catalog](../assets/get-started/product-vault-landing.webp)
+<figure markdown="span">
+  ![Product Vault, with the summary cards, the Product catalog, and OneView in the left navigation](../assets/product-vault/product-vault-landing.webp)
+  <figcaption>Product Vault opens with summary cards for products, lines of business and jurisdictions, then the <strong>Product catalog</strong>. <strong>OneView</strong> is in the left navigation after Filing Manager. The Global Admin banner is admin-only.</figcaption>
+</figure>
 
 Product Vault opens with the subtitle "Every product asset across lines, jurisdictions, and releases," and three summary cards for your products, lines of business and jurisdictions. Below them, the **Product catalog** lists each product with the states it covers and when it was last updated, its **Status** (such as **Published**, **Processed** or **Pending import**) and its **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
 
@@ -49,7 +52,10 @@ See [Product Vault overview](../product-vault/index.md).
 
 Project Workbench is a collaborative environment for building new products and updating existing products.
 
-![Project Workbench, with the four work-type cards above the Project portfolio](../assets/get-started/project-workbench-landing.webp)
+<figure markdown="span">
+  ![Project Workbench, with the four work-type cards, the Project portfolio, and OneView in the left navigation](../assets/workbench/workbench-landing.webp)
+  <figcaption>Project Workbench opens with work-type cards and the <strong>Project portfolio</strong>. <strong>OneView</strong> is in the left navigation after Filing Manager. The Global Admin banner is admin-only.</figcaption>
+</figure>
 
 Project Workbench opens with four cards for the kinds of work: **Form updates**, **Rate updates**, **Rules updates** and **New product**. Below them, the **Project portfolio** lists each project with its **Status**, **Jurisdiction**, **Product** and **Current assignee**. The due date sits under the project name. Use **Type** to filter the list, and choose **+ New project** to start one.
 
@@ -64,7 +70,10 @@ See [Workbench overview](../workbench/index.md).
 
 Filing Manager lets you manage filings and objection handling all the way to approvals.
 
-![Filing Manager, with the Filings list and its search, filter, sort and group tools](../assets/get-started/filing-manager-landing.webp)
+<figure markdown="span">
+  ![Filing Manager, with the Filings list and OneView in the left navigation](../assets/filing-manager/filing-manager-list.webp)
+  <figcaption>Filing Manager lists filings being prepared for submission. <strong>OneView</strong> is in the left navigation immediately after it. The Global Admin banner is admin-only.</figcaption>
+</figure>
 
 Filing Manager lists your filings under **Filings**. Each row shows the filing, its state and type, the **Source project** it came from, its **Owner** and when it was **Last updated**. Use **Search filings**, **Filters**, **Sort** and **Group** above the list to find one, then open it.
 
@@ -76,6 +85,11 @@ See [Filing Manager overview](../filing-manager/index.md).
 ## OneView
 
 **OneView** is where you track state filings. Select it in the left navigation, after **Filing Manager**. Choose a **Project** at the top right, then use the **Filings**, **Forms library**, **Rate/rule library** and **Reports** tabs.
+
+<figure markdown="span">
+  ![OneView in the left navigation, with the Filings grid and the four OneView tabs](../assets/oneview/oneview-filings-grid.webp)
+  <figcaption>Select <strong>OneView</strong> after <strong>Filing Manager</strong> to track state filings. <strong>Add filing</strong> and <strong>Upload SERFF PDFs</strong> are admin-only, as is the Global Admin banner.</figcaption>
+</figure>
 
 See [OneView](../oneview/index.md).
 
