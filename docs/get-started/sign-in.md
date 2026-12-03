@@ -25,7 +25,7 @@ Forgot your password? Select **Forgot password?** on the password step and follo
 ## Confirm your organization
 
 1. Check that the **Dashboard** shows the products and projects you expect.
-2. Your initials appear at the top right of every page.
+2. Your initials appear at the top right of every page. The top bar also has search, notifications and **Open assistant**. Open your initials for **Preferences** and **Logout**.
 3. If you're an organization admin, your organization's name is at the top of **System Administration** → **Account management**.
 
 If you don't see your organization's products, contact your organization admin.

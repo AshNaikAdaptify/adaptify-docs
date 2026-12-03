@@ -11,21 +11,26 @@ video: ""
 
 **Filing Manager** holds your filings being prepared for submission to regulators, from the first package to approval. Each filing covers one state. Filings are created when you complete a Workbench project as Admitted. See [Complete as Admitted](../workbench/complete-project/admitted.md).
 
+**Filing Manager** opens with the subtitle "Filings being prepared for submission to regulators."
+
 ## Find a filing
 
 1. Select **Filing Manager** in the left navigation. The **Filings** count shows how many filings you have.
-2. Use **Search**, **Filters**, **Sort** and **Group** to narrow the list.
+2. Use **Search filings**, **Filters**, **Sort** and **Group** to narrow the list. You can also switch between list and grid views.
 3. Open a filing. You can also open one from **Active projects** on the Dashboard.
 
-A filing's name comes from its project and state, for example "Filing - Personal Auto fall update (Form, Rate) (AL)".
+The list columns are **Filing**, **Source project**, **Owner** and **Last updated**. A filing's name comes from its project and state, for example "Filing - Personal Auto fall update (Form, Rate) (AL)".
 
 ## What's on a filing page
 
+The header shows a progress indicator, for example "6 of 7 ready", and **Show details**. The tabs are **Filing**, **Objections**, **Notes**, **Team** and **Activity**.
+
 | Area | What it shows |
 |---|---|
-| **Path to submission** | A progress tracker for the filing. |
-| **Filing package** | **Not generated** until you select **Generate filing package**, then **Generated**. |
+| **Filing package** | **Not generated** until you select **Generate filing package**, then **Generated**. When it is **Generated**, you can use **View filing package**. |
 | **Submission** | **Not started** until you record it with **Manual submission**, then the disposition, such as **Pending** or **Approved**. |
+| **Rules** | Each in-scope rule, with **Clean**, **Redline** and **Side by side**. |
+| **Supporting documents** | Supporting documents on the filing. |
 | **Objections** tab | The state's objections and your responses. Add one with **+ Add objection**. |
 
 ## Where each task starts

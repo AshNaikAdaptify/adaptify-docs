@@ -12,7 +12,7 @@ video: ""
 
 **Governed repository for all products.**
 
-The **Product Vault** (the Vault) is home base for every product you sell. Each state has its own tabs for forms, manuals, rates, rules and supporting materials. Process your documents, and Adaptify pulls rules from your manuals. Publish a state, and it gets its first release, the **Baseline**.
+The **Product Vault** (the Vault) is home base for every product you sell. The page subtitle reads "Every product asset across lines, jurisdictions, and releases." Each state has its own tabs for forms, manuals, rates, rules and supporting materials. Process your documents, and Adaptify pulls rules from your manuals. Publish a state, and it gets its first release, the **Baseline**.
 
 ## At the top of the Vault
 
@@ -20,12 +20,13 @@ The summary cards show how many **Products**, **Lines of business** and **Jurisd
 
 ## Find a product
 
-Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**.
+Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
 
 1. Select **Product Vault** in the left navigation.
-2. Use **Search products...**, **Filters** or **Sort** to find the product.
-3. Open the product.
-4. Choose a state under **Jurisdiction**. A status chip next to it shows where that state stands, for example **Pending import** or **Processed**.
+2. Use **Search products...**, **Filters** or **Sort** to find the product. **Filters** include **Insurance type**, **Line of business**, **Jurisdiction** and **Active work**. **Sort** offers **A-Z**, **Z-A** and **Recently updated**.
+3. If the catalog is longer than one page, select **Load more** to see the next rows.
+4. Open the product.
+5. Choose a state under **Jurisdiction**. A status chip next to it shows where that state stands, for example **Pending import** or **Processed**.
 
 In the **Product catalog**, each row shows the product's states and when it was last updated. **Status** shows where the product stands, for example **Published** or **Pending Import**. **Active work** shows any open Workbench projects, for example **1 project**.
 
@@ -39,15 +40,15 @@ Each state of a product has these tabs. The count on each tab shows how many ite
 |---|---|
 | **Forms** | Policy forms and endorsements |
 | **Manual** | Manuals, which the Vault reads to find your rules |
-| **Rates** | Rate files |
 | **Rules** | Rules extracted from your manuals |
+| **Rates** | Rate files |
 | **Supporting Materials** | Supporting documents |
 
 When you publish a state, its files become the product's **Baseline**: the first release that later updates build on. See [Review and publish](review-and-publish.md).
 
 ## See every asset on a product
 
-To see all of a product's assets in one list, open the product and select **Actions**, then **Asset summary**. The **Assets summary** dialog has a tab each for **Forms**, **Manuals**, **Rules** and **Rates**. Each asset shows its status, for example **Published**, and the states it's used in. Draft assets that aren't used in any state can be deleted there.
+On the product page, use **Show details**, or open **Actions** for **Asset summary** and **Edit product**. To see all of a product's assets in one list, select **Actions**, then **Asset summary**. The **Assets summary** dialog has a tab each for **Forms**, **Manuals**, **Rules** and **Rates**. Each asset shows its status, for example **Published**, and the states it's used in. Draft assets that aren't used in any state can be deleted there.
 
 ## Bring a product in
 
