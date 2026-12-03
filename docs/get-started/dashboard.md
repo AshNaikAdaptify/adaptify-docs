@@ -28,7 +28,7 @@ The Dashboard is the first page you see after you sign in. Use it to see where y
 | **New project** | **Workbench**, where you choose **+ New project** to start a project. |
 | **Import product** | **Product Vault**, where you choose **Add product** to add a product. |
 | **Workflow management** | The list of your workflows, such as **Product Update** and **Rate Update**. Choose **New workflow** to add one. |
-| **Team management** | **Account management**, with the tabs **Overview**, **Users**, **Form numbering**, **AI configuration** and **Activity**. Choose **Add new user** to add someone. |
+| **Team management** | Administration for your organization's people and access. |
 
 ## Pick up your next task
 
@@ -46,3 +46,4 @@ The Dashboard is the first page you see after you sign in. Use it to see where y
 
 - Take a [read-only tour of a product](quickstart.md).
 - See how a product moves through Adaptify in [Adaptify at a glance](components.md).
+- Open the [Assistant](assistant.md) from the top bar.

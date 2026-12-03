@@ -9,11 +9,16 @@ video: ""
 
 # Reports
 
-Reports gives you one view of Product Vault currentness, Project Workbench execution and Filing Manager progress across your products. Open it from **Reports** in the left navigation.
+Reports gives you one view of Product Vault currentness, Project Workbench execution and Filing Manager progress for P&C insurance product operations. Open it from **Reports** in the left navigation. This is separate from the **Reports** tab inside [OneView](../oneview/index.md).
 
 ## Choose a period
 
-At the top of the **Reports dashboard**, pick the **Period**, for example **Current quarter**. The **Range** and **As of** dates show what the figures cover.
+At the top of the **Reports dashboard**, pick the **Period**, for example **Current quarter**. The **Range** and **As of** dates show what the figures cover. The tabs are **Product Vault**, **Project Workbench** and **Filing Manager**.
+
+<figure markdown="span">
+  ![The Reports dashboard Product Vault tab, with summary cards, the currentness matrix and threshold setup](../assets/reports/reports-dashboard.webp)
+  <figcaption>Open <strong>Reports</strong> in the left navigation to see the <strong>Reports dashboard</strong>. The <strong>Product Vault</strong> tab shows summary cards, the currentness matrix and threshold setup. The Global Admin banner is admin-only.</figcaption>
+</figure>
 
 ## Product Vault tab
 

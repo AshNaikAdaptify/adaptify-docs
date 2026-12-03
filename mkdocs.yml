@@ -55,6 +55,7 @@ nav:
       - Sign in and Org Setup: get-started/sign-in.md
       - Your Dashboard: get-started/dashboard.md
       - "Your first 10 minutes: tour a product": get-started/quickstart.md
+      - Assistant: get-started/assistant.md
   - Product Vault:
       - product-vault/index.md
       - Bring a product into the Vault: product-vault/bring-in-a-product.md
@@ -105,6 +106,14 @@ nav:
   - Filing Manager:
       - filing-manager/index.md
       - Filing statuses and dispositions: filing-manager/statuses.md
+  - OneView:
+      - oneview/index.md
+      - Filings grid and filters: oneview/filings-grid-and-filters.md
+      - Filing detail: oneview/filing-detail.md
+      - Search and saved searches: oneview/search-and-saved-searches.md
+      - Export filings: oneview/export.md
+      - Forms and rate/rule libraries: oneview/libraries.md
+      - OneView reports: oneview/reports.md
   - Rating:
       - How rating works: rating/index.md
       - Rating Catalog: rating-catalog/index.md
@@ -121,6 +130,8 @@ nav:
       - Objection Library: intelligence/objection-library.md
   - Reports:
       - reports/index.md
+  - Administration:
+      - OneView projects and access: admin/oneview-projects-and-access.md
   - Reference:
       - reference/index.md
       - Glossary: reference/glossary.md
