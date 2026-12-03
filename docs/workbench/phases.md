@@ -46,6 +46,16 @@ Your organization admin manages these workflows under **Workflow management** on
 
 Open **Actions** for project actions. In **Select**, the menu can include **Edit project**. **Actions** remains available when the project is at **End**.
 
+<figure markdown="span">
+  ![The Actions menu on a project in Select, showing Edit project](../assets/workbench/project-actions-menu.webp)
+  <figcaption>Open <strong>Actions</strong> for project actions. In <strong>Select</strong>, the menu can include <strong>Edit project</strong>.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A project at End, with every phase checked and Actions still available](../assets/workbench/project-at-end.webp)
+  <figcaption><strong>Actions</strong> remains available when the project is at <strong>End</strong>. Every phase on the stepper shows a checkmark.</figcaption>
+</figure>
+
 ## What happens next
 
 When every child project reaches **End**, you can finish the project with **Complete project**. On a combined project, a banner can state that only the project owner can mark the combined project **Completed**. See [Complete a project](complete-project/index.md).

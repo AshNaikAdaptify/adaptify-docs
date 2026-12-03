@@ -20,7 +20,7 @@ The summary cards show how many **Products**, **Lines of business** and **Jurisd
 
 ## Find a product
 
-Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
+Your products are listed in the **Product catalog**, with each product's **Status** and **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**. When **Programs** is selected, the search field reads **Search programs...**.
 
 1. Select **Product Vault** in the left navigation.
 2. Use **Search products...**, **Filters** or **Sort** to find the product. **Filters** include **Insurance type**, **Line of business**, **Jurisdiction** and **Active work**. **Sort** offers **A-Z**, **Z-A** and **Recently updated**.
@@ -47,6 +47,11 @@ Choose **Programs** to group the catalog by program. Products with no program ap
   <figcaption><strong>Sort</strong> offers <strong>A-Z</strong>, <strong>Z-A</strong> and <strong>Recently updated</strong>.</figcaption>
 </figure>
 
+<figure markdown="span">
+  ![The Product catalog with Programs selected, Search programs, and products listed under NO PROGRAM](../assets/product-vault/product-vault-programs.webp)
+  <figcaption>Choose <strong>Programs</strong> to group the catalog by program. Products with no program appear under <strong>NO PROGRAM</strong>. The search field reads <strong>Search programs...</strong>.</figcaption>
+</figure>
+
 ## What a product contains
 
 Each state of a product has these tabs. The count on each tab shows how many items it holds.
@@ -63,6 +68,11 @@ On **Forms**, use **Search forms** and **Download all**. Each form can have **Wo
 
 On **Rules**, switch between **Hierarchy** and **Source pages**. Use the **All manuals** dropdown and **Search rules...** to find a rule. In **Rule hierarchy**, a manual can show a **Not reviewed** chip. The right pane reads "Select a rule or a page to see it in the manual" until you select one.
 
+<figure markdown="span">
+  ![The Rules tab on a product page, with Hierarchy, Source pages and Search rules](../assets/product-vault/product-detail-rules.webp)
+  <figcaption>On <strong>Rules</strong>, switch between <strong>Hierarchy</strong> and <strong>Source pages</strong>, and use <strong>Search rules...</strong> to find a rule.</figcaption>
+</figure>
+
 When you publish a state, its files become the product's **Baseline**: the first release that later updates build on. See [Review and publish](review-and-publish.md).
 
 ## See every asset on a product
@@ -76,6 +86,16 @@ To see all of a product's assets in one list, select **Actions**, then **Asset s
 <figure markdown="span">
   ![A product page, with Jurisdiction, Release, Show details and Actions, and the Forms tab](../assets/product-vault/product-detail.webp)
   <figcaption>Open a product to choose a <strong>Jurisdiction</strong> and <strong>Release</strong>, then use the <strong>Forms</strong>, <strong>Manual</strong>, <strong>Rules</strong>, <strong>Rates</strong> and <strong>Supporting Materials</strong> tabs.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A product page with Show details open, showing Insurance type, Line of business and the other product fields](../assets/product-vault/product-detail-show-details.webp)
+  <figcaption>Select <strong>Show details</strong> to see the product code, then <strong>Insurance type</strong>, <strong>Line of business</strong>, <strong>Group</strong>, <strong>Underwriting company</strong> and the other product fields.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![The Jurisdiction dropdown on a product page, with a list of states](../assets/product-vault/product-detail-jurisdiction.webp)
+  <figcaption>On the product page, choose a state under <strong>Jurisdiction</strong>.</figcaption>
 </figure>
 
 <figure markdown="span">

@@ -13,6 +13,11 @@ Do this when the state sends an objection letter about a filing. Each objection 
 
 On the **Objections** tab, an empty filing reads "No objections received."
 
+<figure markdown="span">
+  ![The Objections tab on a filing, reading No objections received](../assets/filing-manager/filing-objections.webp)
+  <figcaption>On the <strong>Objections</strong> tab, an empty filing reads "No objections received."</figcaption>
+</figure>
+
 ## Before you start
 
 - Save the state's objection letter as a PDF.

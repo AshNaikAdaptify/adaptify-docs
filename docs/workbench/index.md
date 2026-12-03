@@ -56,6 +56,21 @@ A combined project lists its child projects on a **Projects** tab and shows how 
 
 Select **Show details** to see the project's description, then **Affected product**, **Created date**, **Due date** and **Source product**. **Due date** can appear in red when the date has passed.
 
+<figure markdown="span">
+  ![A project page, with the phase stepper and the Forms tab tools Search forms, Filters, Sort, Group and View package](../assets/workbench/project-overview.webp)
+  <figcaption>A project page shows the phase stepper and the <strong>Forms</strong>, <strong>Notes</strong>, <strong>Team</strong> and <strong>Activity</strong> tabs. On <strong>Forms</strong>, use <strong>Search forms</strong>, <strong>Filters</strong>, <strong>Sort</strong>, <strong>Group</strong> and <strong>View package</strong>.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A project page with Show details open, showing Affected product, Created date, Due date and Source product](../assets/workbench/project-show-details.webp)
+  <figcaption>Select <strong>Show details</strong> to see <strong>Affected product</strong>, <strong>Created date</strong>, <strong>Due date</strong> and <strong>Source product</strong>. <strong>Due date</strong> can appear in red when the date has passed.</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![A combined project with all child projects completed and a banner that only the project owner can mark it Completed](../assets/workbench/combined-project-completed.webp)
+  <figcaption>When every child project is complete, a banner can state that only the project owner can mark the combined project <strong>Completed</strong>.</figcaption>
+</figure>
+
 ## Next
 
 - [Create a project](create-project/index.md)
