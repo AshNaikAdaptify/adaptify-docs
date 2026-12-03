@@ -9,7 +9,9 @@ video: ""
 
 # Complete a project: Admitted or Non-admitted
 
-When every child project has reached **End**, you finish the project with **Complete project**. The dialog has two tabs. Pick the one that matches how each state is regulated.
+When every child project has reached **End**, you finish the project with **Complete project**. On a combined project, a banner can state that only the project owner can mark the combined project **Completed**.
+
+The dialog has two tabs. Pick the one that matches how each state is regulated.
 
 | Choose | When | Result |
 |---|---|---|

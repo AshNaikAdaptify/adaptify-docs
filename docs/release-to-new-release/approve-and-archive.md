@@ -13,12 +13,13 @@ Do this when the state approves the filing. Archiving the approved filing create
 
 ## Steps
 
-1. On the filing, choose the **Pending** chip next to **Submission**.
+1. On the filing, choose the status chip next to **Submission** (for example **Pending**).
 2. Set **Disposition status** to **Approved** and pick the **Change date** from the calendar. Save. The submission shows **Approved**. See [Filing statuses and dispositions](../filing-manager/statuses.md).
-3. Choose **Archive project**.
-4. In **Archive project**, check the **Destination product state** (product and state). Under **Release association**, choose **Create new release**. The **Release version** fills in for you.
-5. Enter the **New business effective date**, the **Renewal effective date** and a **Description**, then archive. A success message appears.
-6. Repeat for each state's filing.
+3. Open **Path to submission**. The current step can be **Archive Filing**.
+4. If the banner **This filing can't be archived** appears, the **Archive** action is unavailable. The banner explains that the state got a later release from another project after this filing was created, and that archiving would overwrite it. Contact support to reconcile this filing.
+5. When archive is available, check the **Destination product state** (product and state). Under **Release association**, choose **Create new release**. The **Release version** fills in for you.
+6. Enter the **New business effective date**, the **Renewal effective date** and a **Description**, then archive. A success message appears.
+7. Repeat for each state's filing.
 
 ## Fields
 

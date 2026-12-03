@@ -40,7 +40,7 @@ Product Vault is a governed repository for all products. It's the single source 
   <figcaption>Product Vault opens with summary cards for products, lines of business and jurisdictions, then the <strong>Product catalog</strong>. <strong>OneView</strong> is in the left navigation after Filing Manager. The Global Admin banner is admin-only.</figcaption>
 </figure>
 
-Product Vault opens with the subtitle "Every product asset across lines, jurisdictions, and releases," and three summary cards for your products, lines of business and jurisdictions. Below them, the **Product catalog** lists each product with the states it covers and when it was last updated, its **Status** (such as **Published**, **Processed** or **Pending import**) and its **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
+Product Vault opens with the subtitle "Every product asset across lines, jurisdictions, and releases," and three summary cards for your products, lines of business and jurisdictions. Below them, the **Product catalog** lists each product with the states it covers and when it was last updated, its **Status** (such as **Published**, **Processed** or **Pending Import**) and its **Active work**. At the top of the catalog are a **Products** / **Programs** toggle, **Search products...**, **Filters**, **Sort** and **Add product**.
 
 - The summary cards count your **Products**, **Lines of business** and **Jurisdictions**.
 - The **Product catalog** lists each product with its **Status** and **Active work**. Use **Search products...**, **Filters** (**Insurance type**, **Line of business**, **Jurisdiction**, **Active work**) and **Sort** (**A-Z**, **Z-A**, **Recently updated**) to find one, then open it to see its states and releases. When the list is longer than one page, **Load more** brings in the next rows.
@@ -75,9 +75,9 @@ Filing Manager lets you manage filings and objection handling all the way to app
   <figcaption>Filing Manager lists filings being prepared for submission. <strong>OneView</strong> is in the left navigation immediately after it. The Global Admin banner is admin-only.</figcaption>
 </figure>
 
-Filing Manager lists your filings under **Filings**. Each row shows the filing, its state and type, the **Source project** it came from, its **Owner** and when it was **Last updated**. Use **Search filings**, **Filters**, **Sort** and **Group** above the list to find one, then open it.
+Filing Manager lists your filings under **Filings**. The default view is a list. Each row shows the filing, its state and type, the **Source project** it came from, its **Owner** and when it was **Last updated**. Use **Search filings**, **Filters**, **Sort** and **Group** above the list to find one, then open it. You can also switch to a grid.
 
-- **Filings** shows each filing as a card with its state and status.
+- **Filings** lists each filing with its state and type. Switch to the grid to see the same filings as cards.
 - Once you have filings, use **Search filings**, **Filters**, **Sort** and **Group** to find one, then open it.
 
 See [Filing Manager overview](../filing-manager/index.md).

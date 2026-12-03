@@ -10,6 +10,8 @@ video: ""
 
 Use a form project to give one or more forms a new edition. If your project is combined, first open its forms child project from the **Projects** tab.
 
+On the **Forms** tab, use **Search forms**, **Filters**, **Sort**, **Group** and **View package**. The columns are **Form**, **Jurisdictions**, **Change type**, **Updated by** and **Last updated**. Change types include **Update** and **Addition**.
+
 ## Steps
 
 1. Open the project. Its **Forms** tab lists the forms in the project.

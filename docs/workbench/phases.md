@@ -42,10 +42,10 @@ From **Review** on, the person in that phase can also select **Reject**.
 
 Your organization admin manages these workflows under **Workflow management** on the Dashboard. If your organization has changed its workflows, your phases may differ.
 
-## Delete a project you started by mistake
+## Project actions
 
-While the project is in **Select**, open **Actions** and choose **Delete**. From **Review** on, **Actions** no longer appears.
+Open **Actions** for project actions. In **Select**, the menu can include **Edit project**. **Actions** remains available when the project is at **End**.
 
 ## What happens next
 
-When every child project reaches **End**, the project shows **Complete project** next to the phase stepper. Use it to finish the project. See [Complete a project](complete-project/index.md).
+When every child project reaches **End**, you can finish the project with **Complete project**. On a combined project, a banner can state that only the project owner can mark the combined project **Completed**. See [Complete a project](complete-project/index.md).

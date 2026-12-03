@@ -23,7 +23,7 @@ Open it from **Workbench** in the left navigation.
   - **Rate updates:** adjust rating factors and structures.
   - **Rules updates:** modify underwriting rules.
   - **New product:** create a new insurance product.
-- **Project portfolio:** your projects, with a count. Columns are **Project**, **Status**, **Jurisdiction**, **Product** and **Current assignee**. Each project's due date sits under its name in the **Project** column.
+- **Project portfolio:** your projects, with a count. Columns are **Project**, **Status**, **Jurisdiction**, **Product** and **Current assignee**. Each project's due date sits under its name in the **Project** column. Combined rows also show an "N projects" badge, for example "3 projects". **Status** can include **Draft**, **Select**, **End** and **Completed**.
   - Filter them with **Type**.
   - Switch between list and grid views.
   - Turn on **Show Archived Projects Only** to see archived projects.
@@ -48,11 +48,13 @@ Open it from **Workbench** in the left navigation.
 
 ## Inside a project
 
-A project page shows a phase stepper, for example **Select**, **Review**, **Approve** and **End**, with the person working on each phase. Below it are tabs for the work, such as **Forms**, **Notes**, **Team** and **Activity**.
+A project page shows a phase stepper, for example **Select**, **Review**, **Approve** and **End**, with the person working on each phase. Use **Show details** and **Actions** at the top. Below the stepper are tabs for the work, such as **Forms**, **Notes**, **Team** and **Activity**.
 
-A combined project lists its child projects on a **Projects** tab and shows how many are complete.
+On the **Forms** tab, use **Search forms**, **Filters**, **Sort**, **Group** and **View package**. The columns are **Form**, **Jurisdictions**, **Change type**, **Updated by** and **Last updated**. Change types include **Update** and **Addition**.
 
-Select **Show details** to see the project's description, its states, when it was created and when it's due.
+A combined project lists its child projects on a **Projects** tab and shows how many are complete, for example "3 of 3 projects completed". When every child is done, a banner can read that all child projects are completed and that only the project owner can mark the combined project **Completed**.
+
+Select **Show details** to see the project's description, then **Affected product**, **Created date**, **Due date** and **Source product**. **Due date** can appear in red when the date has passed.
 
 ## Next
 
