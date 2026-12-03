@@ -9,7 +9,7 @@ video: ""
 
 # Reports
 
-Reports gives you one view of Product Vault currentness, Project Workbench execution and Filing Manager progress for P&C insurance product operations. Open it from **Reports** in the left navigation. This is separate from the **Reports** tab inside [OneView](../oneview/index.md).
+Reports gives you one view of Product Vault currentness, Project Workbench execution and Filing Manager progress for P&C insurance product operations. Open it from **Reports** in the left navigation. This is separate from the **Reports** tab inside **OneView**.
 
 ## Choose a period
 

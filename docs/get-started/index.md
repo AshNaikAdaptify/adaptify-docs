@@ -87,11 +87,9 @@ See [Filing Manager overview](../filing-manager/index.md).
 **OneView** is where you track state filings. Select it in the left navigation, after **Filing Manager**. Choose a **Project** at the top right, then use the **Filings**, **Forms library**, **Rate/rule library** and **Reports** tabs.
 
 <figure markdown="span">
-  ![OneView in the left navigation, with the Filings grid and the four OneView tabs](../assets/oneview/oneview-filings-grid.webp)
+  ![OneView in the left navigation, with the Filings grid and the four OneView tabs](../assets/get-started/oneview-filings-grid.webp)
   <figcaption>Select <strong>OneView</strong> after <strong>Filing Manager</strong> to track state filings. <strong>Add filing</strong> and <strong>Upload SERFF PDFs</strong> are admin-only, as is the Global Admin banner.</figcaption>
 </figure>
-
-See [OneView](../oneview/index.md).
 
 ## Next
 

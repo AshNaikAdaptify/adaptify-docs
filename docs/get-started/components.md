@@ -19,7 +19,7 @@ Adaptify has three components. Together they cover a product from its current re
 | **Project Workbench** | A collaborative environment for building new products and updating existing products. | **Workbench** |
 | **Filing Manager** | Manage filings and objection handling all the way to approvals. | **Filing Manager** |
 
-The left navigation also includes **OneView**, after **Filing Manager**, where you track state filings once they are with the regulator. See [OneView](../oneview/index.md).
+The left navigation also includes **OneView**, after **Filing Manager**, where you track state filings once they are with the regulator.
 
 ## How a product moves through Adaptify
 
