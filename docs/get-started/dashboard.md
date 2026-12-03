@@ -46,4 +46,4 @@ The Dashboard is the first page you see after you sign in. Use it to see where y
 
 - Take a [read-only tour of a product](quickstart.md).
 - See how a product moves through Adaptify in [Adaptify at a glance](components.md).
-- Open the [Assistant](assistant.md) from the top bar.
+- Open the **Assistant** from the top bar.
